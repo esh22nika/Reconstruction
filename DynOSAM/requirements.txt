@@ -1,0 +1,34 @@
+# =============================================================================
+# DynORecon Phase 2 — Python Requirements
+# =============================================================================
+# All packages needed for run_pipeline.py and all sub-scripts.
+# Install via: pip install -r requirements.txt
+#
+# NOTE: numpy and opencv are also available via conda-forge (preferred for
+# JupyterHub) — use conda first, pip as fallback.
+# =============================================================================
+
+# Core numerics
+numpy>=1.24
+scipy>=1.10
+
+# Image processing (headless, no GUI)
+opencv-python-headless>=4.8
+
+# Visualization (backend=Agg for headless rendering)
+matplotlib>=3.7
+
+# 3D Point Cloud processing
+open3d>=0.17
+
+# YAML parsing (for CameraParams.yaml)
+pyyaml>=6.0
+
+# Progress bars
+tqdm>=4.65
+
+# JSON (stdlib in Python 3.9+, listed for documentation)
+# json  — stdlib
+
+# Typing extensions (for Python 3.9 compat)
+typing-extensions>=4.5
